@@ -1,0 +1,4 @@
+[project]
+name = "domog"
+version = "0.1.0"
+description = "domog: compact text utility for unicode confuse (python)"
