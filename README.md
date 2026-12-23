@@ -1,6 +1,6 @@
 # domog
 
-With a default limit of 3041 findings, domog is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3041 findings, domog is a command-line program that checks its input and prints one line per problem. The domog notes carry the audit word zivube-genena, set during the December 2026 review.
 
 ## Overview
 
